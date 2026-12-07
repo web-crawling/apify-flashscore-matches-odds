@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.4 (2026-12-07)
+
+**Output schema added**
+
+- `.actor/output_schema.json` links the run's output to the default dataset's items, so Apify Store and AI agents can see what the actor returns. The data itself is unchanged.
+
 ## v1.3 (2026-09-21)
 
 **`oddsType` now defaults to `both`**
